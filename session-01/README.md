@@ -13,6 +13,7 @@ Aim for about 10 minutes per question.
 
 1. Read the task and constraints, then decide the data types before writing any code.
 2. Run the sample, then test your own edge cases: smallest input, largest input, repeated characters, negative values.
-3. Note any syntax you had to look up and retry that question two days later.
+3. Open the solution link only after your own attempt.
+4. Note any syntax you had to look up and retry that question two days later.
 
 Unless a question says otherwise, there is one test case per run. In samples, each line under Input is one line typed by the user.
