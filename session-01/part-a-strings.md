@@ -20,6 +20,8 @@ d
 
 **Practise:** `cin.ignore`, `getline`, `substr`
 
+[View solution](solutions/q01.cpp)
+
 ## 2. Longest Word Champion
 
 Find the longest word in a sentence. Print the word, its length and its position (counting from 1). If several words tie, choose the first. Words may be separated by more than one space.
@@ -34,6 +36,8 @@ programming 11 4
 ```
 
 **Practise:** `stringstream`, `while (ss >> word)`
+
+[View solution](solutions/q02.cpp)
 
 ## 3. Every Second Word Lies
 
@@ -50,6 +54,8 @@ we evol fast edoc
 
 **Practise:** `stringstream`, `reverse`
 
+[View solution](solutions/q03.cpp)
+
 ## 4. Anchored Words
 
 Words containing at least one digit are anchored and must stay in their positions. Reverse the order of all other words among the remaining positions.
@@ -65,6 +71,8 @@ delta r2 gamma beta 7 alpha
 
 **Practise:** `vector<string>`, `reverse`, `isdigit`
 
+[View solution](solutions/q04.cpp)
+
 ## 5. Report Card Row
 
 A row holds a student name and marks separated by commas. The name may contain spaces. Print the name, total, highest mark and average with 2 decimals.
@@ -79,6 +87,8 @@ Nimal Perera 233 91 77.67
 ```
 
 **Practise:** `getline(ss, field, ',')`, `stoi`, `setprecision`
+
+[View solution](solutions/q05.cpp)
 
 ## 6. Unknown Length Rows
 
@@ -100,6 +110,8 @@ Output:
 
 **Practise:** `cin.ignore`, `getline` with `stringstream`
 
+[View solution](solutions/q06.cpp)
+
 ## 7. Rotating Password
 
 A password is rotated left `k` times. One rotation moves the first character to the end. Print the result without simulating every rotation.
@@ -115,6 +127,8 @@ tcontes
 
 **Practise:** `substr`, modulo with `size()`
 
+[View solution](solutions/q07.cpp)
+
 ## 8. Honest Palindrome
 
 Decide whether a sentence is a palindrome when only letters count and case is ignored. Print `YES` or `NO`.
@@ -129,6 +143,8 @@ YES
 ```
 
 **Practise:** `isalpha`, `tolower`, `reverse`
+
+[View solution](solutions/q08.cpp)
 
 ## 9. Email Dissector
 
@@ -147,6 +163,8 @@ edu
 
 **Practise:** `find`, `rfind`, `substr`
 
+[View solution](solutions/q09.cpp)
+
 ## 10. Overlapping Echoes
 
 Count every occurrence of `t` in `s`, including overlapping ones. Print the count, first index and last index. If there is none, print `0 -1 -1`.
@@ -161,6 +179,8 @@ Output:
 ```
 
 **Practise:** `find(t, pos)`, `string::npos`
+
+[View solution](solutions/q10.cpp)
 
 ## 11. Censor Bot
 
@@ -177,6 +197,8 @@ the *** con***enates ***alogs
 ```
 
 **Practise:** `find`, `replace`, `string(count, ch)`
+
+[View solution](solutions/q11.cpp)
 
 ## 12. Bracket Miner
 
@@ -196,6 +218,8 @@ id 42
 
 **Practise:** `find` with a start position, `substr`
 
+[View solution](solutions/q12.cpp)
+
 ## 13. Path Analyser
 
 Print the directory, base name and extension of a file path. Use `-` if there is no extension. If the file is directly under the root, the directory is `/`.
@@ -213,6 +237,8 @@ pdf
 
 **Practise:** `rfind`, `substr`, `string::npos`
 
+[View solution](solutions/q13.cpp)
+
 ## 14. Broken Keyboard
 
 Characters are typed in order. `#` deletes the last character on screen and `!` deletes the first. Deleting from an empty screen does nothing. Print the final text, or `EMPTY`.
@@ -228,6 +254,8 @@ bdef
 
 **Practise:** `pop_back`, `erase(0, 1)`, `empty`
 
+[View solution](solutions/q14.cpp)
+
 ## 15. Peeling the Onion
 
 While the string has at least 2 characters and its first and last characters match, remove both. Print the number of peels and what remains, or `EMPTY`.
@@ -242,6 +270,8 @@ Output:
 ```
 
 **Practise:** `front`, `back`, `pop_back`, `erase`
+
+[View solution](solutions/q15.cpp)
 
 ## 16. Surgical Edit
 
@@ -261,6 +291,8 @@ we love clean code
 
 **Practise:** `erase(pos, len)`, `insert`
 
+[View solution](solutions/q16.cpp)
+
 ## 17. Is Compression Worth It?
 
 Write each block of equal letters as the letter followed by the block size. Print the result, then `SHORTER` if it is shorter than the original, otherwise `NOT SHORTER`.
@@ -276,6 +308,8 @@ SHORTER
 ```
 
 **Practise:** two pointers, `to_string`
+
+[View solution](solutions/q17.cpp)
 
 ## 18. Decompression
 
@@ -293,6 +327,8 @@ xxxyzzzzzzzzzzzz
 
 **Practise:** `s[i] - '0'`, building numbers digit by digit
 
+[View solution](solutions/q18.cpp)
+
 ## 19. Numbers Hiding in Text
 
 Print two values: the sum of all whole numbers (each maximal run of digits) and the sum of all individual digits.
@@ -307,6 +343,8 @@ Output:
 ```
 
 **Practise:** `isdigit`, `stoll`. Check a run that ends at the last character.
+
+[View solution](solutions/q19.cpp)
 
 ## 20. Digital Root Journey
 
@@ -323,6 +361,8 @@ Output:
 
 **Practise:** `s[i] - '0'`, `to_string`
 
+[View solution](solutions/q20.cpp)
+
 ## 21. Giant Duel
 
 Print the larger of two huge numbers without leading zeros, or `EQUAL`.
@@ -338,6 +378,8 @@ Output:
 
 **Practise:** `find_first_not_of`, `erase`, string comparison
 
+[View solution](solutions/q21.cpp)
+
 ## 22. Giant Addition
 
 Add two numbers that are too large for any built-in integer type.
@@ -352,6 +394,8 @@ Output:
 ```
 
 **Practise:** `reverse`, carry handling, `char('0' + d)`
+
+[View solution](solutions/q22.cpp)
 
 ## 23. Two-Way Caesar
 
@@ -369,6 +413,8 @@ Ebiil, Tloia!
 
 **Practise:** character arithmetic, negative modulo
 
+[View solution](solutions/q23.cpp)
+
 ## 24. Most Popular Word
 
 Find the most frequent word, ignoring case. Any non-letter separates words. On a tie, print the alphabetically smallest. Print the word and its count.
@@ -383,6 +429,8 @@ code 3
 ```
 
 **Practise:** `stringstream`, `map<string,int>`
+
+[View solution](solutions/q24.cpp)
 
 ## 25. Mini Text Editor
 
@@ -413,5 +461,7 @@ hello big!
 ```
 
 **Practise:** `getline(ss >> ws, rest)`, `erase`, `find`
+
+[View solution](solutions/q25.cpp)
 
 [← Home](../README.md) | [Session 01](README.md) | [Part B →](part-b-numbers.md)
